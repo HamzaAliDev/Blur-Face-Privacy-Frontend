@@ -23,14 +23,14 @@ Face Blur Privacy Tool is a user-friendly privacy protection solution that lever
 ### Image Mode - Face Blurring
 Upload and blur faces in images with adjustable blur intensity and real-time comparison.
 
-![Image Mode Screenshot](screenshot/image-mode.png/800x500?text=Image+Blurring+Mode)
+![Image Mode Screenshot](screenshot/image-mode.png?text=Image+Blurring+Mode)
 
 *Image upload, blur adjustment, and side-by-side comparison interface*
 
 ### Video Mode - Video Processing
 Process videos with face detection and blurring, complete with download capabilities.
 
-![Video Mode Screenshot](screenshot/video-mode.png/800x500?text=Video+Processing+Mode)
+![Video Mode Screenshot](screenshot/video-mode.png?text=Video+Processing+Mode)
 
 *Video upload, processing, and comparison with playback controls*
 
